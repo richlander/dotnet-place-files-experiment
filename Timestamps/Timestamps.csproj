@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>timestamps</AssemblyName>
+
+    <!-- Tool packaging -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>timestamps</ToolCommandName>
+    <PackageId>Timestamps</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Example</Authors>
+    <Description>A tool that analyzes timestamps in files</Description>
+
+    <!-- Exclude from IsAotCompatible inheritance -->
+    <IsAotCompatible>false</IsAotCompatible>
+  </PropertyGroup>
+</Project>

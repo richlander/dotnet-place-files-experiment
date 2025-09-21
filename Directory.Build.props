@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!-- Enable artifacts mode for better build isolation -->
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+
+    <!-- Common settings -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

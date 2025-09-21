@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>timestamper</AssemblyName>
+
+    <!-- Tool packaging -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>timestamper</ToolCommandName>
+    <PackageId>Timestamper</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Example</Authors>
+    <Description>A tool that adds timestamps to files</Description>
+
+    <!-- Exclude from IsAotCompatible inheritance -->
+    <IsAotCompatible>false</IsAotCompatible>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GetTimestamp" Version="1.0.0" />
+  </ItemGroup>
+</Project>
