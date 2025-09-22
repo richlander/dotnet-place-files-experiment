@@ -64,6 +64,9 @@ BenchmarkDotNet.Artifacts/
 project.lock.json
 project.fragment.lock.json
 artifacts/
+_artifacts/
+_local-feed/
+_bin/
 
 # Tye
 .tye/
